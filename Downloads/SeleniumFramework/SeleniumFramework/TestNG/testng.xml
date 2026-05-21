@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite  parallel="tests"  name="Suite" >
+<groups><run><include name="Righttest"></include></run></groups>
+  <test thread-count="10" name="Righttest">
+    <classes>
+      
+      <class name="Selenium.EcommerceApplicationPageOrientation"></class>
+      
+    
+    </classes>
+  </test> <!-- Test -->
+  
+  <test thread-count="10" name="Errortest">
+    <classes>
+      
+      <class name="Selenium.ErrorValidation"></class>
+      
+    
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
